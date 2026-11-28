@@ -57,6 +57,7 @@ All from [OpenGameArt.org](https://opengameart.org). Some tracks were converted 
 | Typewriter Sounds (single keys cut from it) | Cassie-OrbitGames | CC0 | [link](https://opengameart.org/content/typewriter-sounds) |
 | Game Sound - Chime | gh0stfounder | CC0 | Freesound.org |
 | GLEAM-GLOW-SFX-CHIME | newagesoup | CC0 | Freesound.org |
+| Sinulog drums: bass drum, marching snare, tenor drum and stick clicks (trimmed and made louder) | Versilian Studios, [Versilian Community Sample Library (VCSL)](https://github.com/sgossner/VCSL) | CC0 | [link](https://github.com/sgossner/VCSL) |
 | Button click and other small sounds | the team | — | made for the game |
 
 ## School logos
@@ -69,6 +70,7 @@ The University of Northern Philippines seal and the CCIT logo appear only in the
 - **LDtkToUnity** by Cammin, MIT License. Copyright (c) 2023 Cammin.
 - **Utf8Json** by Yoshifumi Kawai (included in LDtkToUnity), MIT License. Copyright (c) 2017 Yoshifumi Kawai.
 - **Liberation Sans** font, SIL Open Font License 1.1. Digitized data copyright (c) 2010 Google Corporation, with Reserved Font Arimo, Tinos and Cousine. Copyright (c) 2012 Red Hat, Inc., with Reserved Font Name Liberation.
+- **Noto Sans Tagalog** font, SIL Open Font License 1.1. Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tagalog). The Baybayin letters in the Intramuros culture game were drawn from this font; the font file itself is not in the game.
 
 ### MIT License (LDtkToUnity, Utf8Json)
 
@@ -78,7 +80,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### SIL Open Font License 1.1 (Liberation Sans)
+### SIL Open Font License 1.1 (Liberation Sans, Noto Sans Tagalog)
 
 The full license text is at [openfontlicense.org](https://openfontlicense.org/open-font-license-official-text/).
 
