@@ -44,6 +44,16 @@ All from [OpenGameArt.org](https://opengameart.org). Some tracks were converted 
 | Kingdom of a Million Elephants under a White Parasol | Spring Spring | CC0 | OpenGameArt.org |
 | Prepare Your Swords | bojidar-bg | CC0 | OpenGameArt.org |
 | Medieval: Harvest Season | RandomMind | CC0 | OpenGameArt.org |
+| Enchanted Festival (main menu) | Matthew Pablo | CC BY 3.0 | [link](https://opengameart.org/content/enchanted-festival) |
+| Sunday Afternoon (Intramuros) | Kistol | CC BY 3.0 | [link](https://opengameart.org/content/sunday-afternoon) |
+| Medieval: Minstrel Dance (Vigan) | RandomMind | CC0 | [link](https://opengameart.org/node/92393) |
+| Happy Clappy Loop (Kawit) | OwlishMedia | CC0 | [link](https://opengameart.org/content/happy-clappy-loop) |
+| Jumping Jamboree (Cebu) | tcarisland | CC BY 4.0 | [link](https://opengameart.org/content/jumping-jamboree) |
+| Feel Good Island (Leyte) | Brandon Morris | CC0 | [link](https://opengameart.org/content/feel-good-island) |
+| Happy Beat (Panay) | burabotti | CC0 | [link](https://opengameart.org/content/happy-beat) |
+| Steel Ballad (Dapitan) | Centurion_of_war | CC BY 4.0 | [link](https://opengameart.org/content/steel-ballad) |
+| Jungle Jumpin' (Lake Lanao) | Scott Elliott | CC BY 4.0 | [link](https://opengameart.org/node/165025) |
+| Monkey Island Band (Sultan Kudarat's Kota) | Eric Matyas, Soundimage.org | CC BY 4.0 | [link](https://opengameart.org/content/monkey-island-band-loop) |
 
 ## Sound effects
 
