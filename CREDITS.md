@@ -50,10 +50,14 @@ All from [OpenGameArt.org](https://opengameart.org). Some tracks were converted 
 | Happy Clappy Loop (Kawit) | OwlishMedia | CC0 | [link](https://opengameart.org/content/happy-clappy-loop) |
 | Jumping Jamboree (Cebu) | tcarisland | CC BY 4.0 | [link](https://opengameart.org/content/jumping-jamboree) |
 | Feel Good Island (Leyte) | Brandon Morris | CC0 | [link](https://opengameart.org/content/feel-good-island) |
-| Happy Beat (Panay) | burabotti | CC0 | [link](https://opengameart.org/content/happy-beat) |
-| Steel Ballad (Dapitan) | Centurion_of_war | CC BY 4.0 | [link](https://opengameart.org/content/steel-ballad) |
+| Happy Beat (Panay, earlier song) | burabotti | CC0 | [link](https://opengameart.org/content/happy-beat) |
+| Steel Ballad (Dapitan, earlier song) | Centurion_of_war | CC BY 4.0 | [link](https://opengameart.org/content/steel-ballad) |
 | Jungle Jumpin' (Lake Lanao) | Scott Elliott | CC BY 4.0 | [link](https://opengameart.org/node/165025) |
-| Monkey Island Band (Sultan Kudarat's Kota) | Eric Matyas, Soundimage.org | CC BY 4.0 | [link](https://opengameart.org/content/monkey-island-band-loop) |
+| Monkey Island Band (Sultan Kudarat's Kota, earlier song) | Eric Matyas, Soundimage.org | CC BY 4.0 | [link](https://opengameart.org/content/monkey-island-band-loop) |
+| Game Music Loop - Intense (Knowledge Challenge) | HorrorPen | CC BY 3.0 | [link](https://opengameart.org/content/game-music-loop-intense) |
+| Pleasant Creek (Dapitan) | Matthew Pablo, [matthewpablo.com](http://www.matthewpablo.com) | CC BY 3.0 | [link](https://opengameart.org/node/21503) |
+| calm bgm (Mindanao road maps) | syncopika | CC BY 3.0 | [link](https://opengameart.org/node/40660) |
+| Rising Tension (Sultan Kudarat's Kota) | Music by Marcelo Fernández, [marcelofernandezmusic.com](http://www.marcelofernandezmusic.com) | CC BY 4.0 | [link](https://opengameart.org/node/110393) |
 
 ## Sound effects
 
